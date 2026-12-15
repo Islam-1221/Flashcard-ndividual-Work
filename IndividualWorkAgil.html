@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcard</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f7f3ef;
+      color: #231b18;
+      font-family: Arial, sans-serif;
+      padding: 24px;
+    }
+
+    .bir {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .iki {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .uc {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .dord {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .bes {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .alti {
+      background-color: #ffffff;
+      border: 1.5px solid #231b18;
+      border-radius: 16px;
+      box-shadow: 2px 3px 0 #231b18;
+    }
+
+    .yeddi {
+      background-color: #ffffff;
+      border: 1.5px solid #231b18;
+      border-radius: 99px;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #231b18;
+    }
+
+    .sari {
+      background-color: #f6c844;
+    }
+
+    .mavi {
+      background-color: #93a7f8;
+    }
+
+    .yasil {
+      background-color: #49d8b5;
+    }
+
+    .qirmizi {
+      background-color: #f67aa8;
+    }
+
+    .benovseyi {
+      background-color: #f382df;
+    }
+
+    .sekkiz {
+      margin-bottom: 24px;
+    }
+
+    .dogguz {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .sekil {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+    }
+
+    .on {
+      padding: 4px;
+      border-radius: 99px;
+      gap: 4px;
+    }
+
+    .ugur {
+      border-color: #ffffff;
+    }
+
+    .nihat {
+      display: grid;
+      grid-template-columns: 2.1fr 1fr;
+      gap: 24px;
+    }
+
+    .ss {
+      padding: 16px 20px;
+      border-bottom: 1.5px solid #231b18;
+    }
+
+    .aa {
+      padding: 16px 20px;
+      border-top: 1.5px solid #231b18;
+    }
+
+    .maa {
+      padding: 20px;
+      align-items: center;
+      gap: 18px;
+      flex-grow: 1;
+    }
+
+    .card {
+      width: 100%;
+      height: 320px;
+      background-color: #f982d5;
+      padding: 20px 24px;
+      justify-content: space-between;
+      text-align: center;
+    }
+
+    .card h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #3d2c36;
+    }
+
+    .badge {
+      font-size: 12px;
+      padding: 5px 14px;
+      box-shadow: 1px 2px 0 #231b18;
+    }
+
+    .star-b {
+      font-size: 24px;
+      color: #7c8ff8;
+    }
+
+    .star-y {
+      font-size: 24px;
+      color: #f6c844;
+    }
+
+    .pill {
+      width: 50px;
+      height: 8px;
+      background-color: #ffffff;
+      border: 1.5px solid #231b18;
+      border-radius: 99px;
+    }
+
+    .shadow-btn {
+      box-shadow: 2px 2px 0 #231b18;
+      padding: 10px 20px;
+    }
+
+    .counter {
+      font-size: 13px;
+      color: #5c534e;
+    }
+
+    .stats {
+      padding: 20px;
+      gap: 14px;
+    }
+
+    .stat {
+      display: flex;
+      flex-grow: 1;
+      border-radius: 12px;
+    }
+
+    .stat-info {
+      flex-grow: 1;
+      padding: 14px 16px;
+      justify-content: space-between;
+    }
+
+    .stat-info span {
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .stat-info strong {
+      font-size: 30px;
+    }
+
+    .stat-icon {
+      width: 85px;
+      border-left: 1.5px solid #231b18;
+      border-radius: 0 10px 10px 0;
+      font-size: 24px;
+    }
+
+    @media (max-width: 850px) {
+      .nihat {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bir">
+    <div class="sekkiz iki">
+      <div class="dogguz dord">
+        <div class="sekil alti sari uc">&#10065;</div>
+        <span>Flashcard</span>
+      </div>
+      <div class="on alti dord">
+        <button type="button" class="yeddi sari">Study Mode</button>
+        <button type="button" class="yeddi ugur">All Cards</button>
+      </div>
+    </div>
+
+    <div class="nihat">
+      <div class="alti bes">
+        <div class="ss iki">
+          <div class="dord">
+            <button type="button" class="yeddi">All Categories &#8964;</button>
+            <label>
+              <input type="checkbox">
+              Hide Mastered
+            </label>
+          </div>
+          <button type="button" class="yeddi">&#8644; Shuffle</button>
+        </div>
+
+        <div class="maa bes">
+          <div class="card alti bes">
+            <div class="iki">
+              <span></span>
+              <span class="yeddi badge">Web Development</span>
+              <span class="star-b">&#10022;</span>
+            </div>
+            <div>
+              <h1>What does HTML stand for?</h1>
+              <p>Click to reveal answer</p>
+            </div>
+            <div class="iki">
+              <span class="star-y">&#10022;</span>
+              <div class="dord">
+                <div class="pill"></div>
+                <span>0/5</span>
+              </div>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="dord">
+            <button type="button" class="yeddi sari shadow-btn">&#10003; I Know This</button>
+            <button type="button" class="yeddi shadow-btn">&#8634; Reset Progress</button>
+          </div>
+        </div>
+
+        <div class="aa iki">
+          <button type="button" class="yeddi">&lt; Previous</button>
+          <span class="counter">Card 1 of 40</span>
+          <button type="button" class="yeddi">Next &gt;</button>
+        </div>
+      </div>
+
+      <div class="stats alti bes">
+        <h2>Study Statistics</h2>
+        <div class="stat alti">
+          <div class="stat-info bes">
+            <span>Total Cards</span>
+            <strong>40</strong>
+          </div>
+          <div class="stat-icon mavi uc">&#9776;</div>
+        </div>
+        <div class="stat alti">
+          <div class="stat-info bes">
+            <span>Mastered</span>
+            <strong>11</strong>
+          </div>
+          <div class="stat-icon yasil uc">&#10026;</div>
+        </div>
+        <div class="stat alti">
+          <div class="stat-info bes">
+            <span>In Progress</span>
+            <strong>21</strong>
+          </div>
+          <div class="stat-icon qirmizi uc">&#9782;</div>
+        </div>
+        <div class="stat alti">
+          <div class="stat-info bes">
+            <span>Not Started</span>
+            <strong>8</strong>
+          </div>
+          <div class="stat-icon benovseyi uc">&#9744;</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
